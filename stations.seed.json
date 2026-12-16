@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "ak-anchorage",
+  "name": "Anchorage",
+  "state": "AK",
+  "lat": 61.1743,
+  "lon": -149.2843,
+  "epa_city": "ANCHORAGE"
+ },
+ {
+  "id": "ak-fairbanks",
+  "name": "Fairbanks",
+  "state": "AK",
+  "lat": 64.8365,
+  "lon": -147.6517,
+  "epa_city": "FAIRBANKS"
+ },
+ {
+  "id": "ak-juneau",
+  "name": "Juneau",
+  "state": "AK",
+  "lat": 58.3729,
+  "lon": -134.1784,
+  "epa_city": "JUNEAU"
+ },
+ {
+  "id": "al-birmingham",
+  "name": "Birmingham",
+  "state": "AL",
+  "lat": 33.5272,
+  "lon": -86.797,
+  "epa_city": "BIRMINGHAM"
+ },
+ {
+  "id": "al-mobile",
+  "name": "Mobile",
+  "state": "AL",
+  "lat": 30.6682,
+  "lon": -88.1079,
+  "epa_city": "MOBILE"
+ },
+ {
+  "id": "al-montgomery",
+  "name": "Montgomery",
+  "state": "AL",
+  "lat": 32.3485,
+  "lon": -86.2673,
+  "epa_city": "MONTGOMERY"
+ },
+ {
+  "id": "ar-ft-smith",
+  "name": "Fort Smith",
+  "state": "AR",
+  "lat": 35.3493,
+  "lon": -94.3709,
+  "epa_city": "FT SMITH"
+ },
+ {
+  "id": "ar-little-rock",
+  "name": "Little Rock",
+  "state": "AR",
+  "lat": 34.7254,
+  "lon": -92.3586,
+  "epa_city": "LITTLE ROCK"
+ },
+ {
+  "id": "az-phoenix",
+  "name": "Phoenix",
+  "state": "AZ",
+  "lat": 33.5722,
+  "lon": -112.0901,
+  "epa_city": "PHOENIX"
+ },
+ {
+  "id": "az-tucson",
+  "name": "Tucson",
+  "state": "AZ",
+  "lat": 32.153,
+  "lon": -110.8708,
+  "epa_city": "TUCSON"
+ },
+ {
+  "id": "az-yuma",
+  "name": "Yuma",
+  "state": "AZ",
+  "lat": 32.5163,
+  "lon": -114.5218,
+  "epa_city": "YUMA"
+ },
+ {
+  "id": "ca-anaheim",
+  "name": "Anaheim",
+  "state": "CA",
+  "lat": 33.8555,
+  "lon": -117.7587,
+  "epa_city": "ANAHEIM"
+ },
+ {
+  "id": "ca-bakersfield",
+  "name": "Bakersfield",
+  "state": "CA",
+  "lat": 35.3532,
+  "lon": -119.0379,
+  "epa_city": "BAKERSFIELD"
+ },
+ {
+  "id": "ca-eureka",
+  "name": "Eureka",
+  "state": "CA",
+  "lat": 40.7976,
+  "lon": -124.1542,
+  "epa_city": "EUREKA"
+ },
+ {
+  "id": "ca-fresno",
+  "name": "Fresno",
+  "state": "CA",
+  "lat": 36.7827,
+  "lon": -119.7934,
+  "epa_city": "FRESNO"
+ },
+ {
+  "id": "ca-los-angeles",
+  "name": "Los Angeles",
+  "state": "CA",
+  "lat": 34.0194,
+  "lon": -118.4108,
+  "epa_city": "LOS ANGELES"
+ },
+ {
+  "id": "ca-riverside",
+  "name": "Riverside",
+  "state": "CA",
+  "lat": 33.9381,
+  "lon": -117.3932,
+  "epa_city": "RIVERSIDE"
+ },
+ {
+  "id": "ca-sacramento",
+  "name": "Sacramento",
+  "state": "CA",
+  "lat": 38.5677,
+  "lon": -121.4682,
+  "epa_city": "SACRAMENTO"
+ },
+ {
+  "id": "ca-san-bernardino-county",
+  "name": "San Bernardino County",
+  "state": "CA",
+  "lat": 34.1083,
+  "lon": -117.2898,
+  "epa_city": "SAN BERNARDINO COUNTY"
+ },
+ {
+  "id": "ca-san-diego",
+  "name": "San Diego",
+  "state": "CA",
+  "lat": 32.815,
+  "lon": -117.1356,
+  "epa_city": "SAN DIEGO"
+ },
+ {
+  "id": "ca-san-francisco",
+  "name": "San Francisco",
+  "state": "CA",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "epa_city": "SAN FRANCISCO"
+ },
+ {
+  "id": "ca-san-jose",
+  "name": "San Jose",
+  "state": "CA",
+  "lat": 37.296,
+  "lon": -121.8146,
+  "epa_city": "SAN JOSE"
+ },
+ {
+  "id": "co-colorado-springs",
+  "name": "Colorado Springs",
+  "state": "CO",
+  "lat": 38.8673,
+  "lon": -104.7607,
+  "epa_city": "COLORADO SPRINGS"
+ },
+ {
+  "id": "co-denver",
+  "name": "Denver",
+  "state": "CO",
+  "lat": 39.7619,
+  "lon": -104.8811,
+  "epa_city": "DENVER"
+ },
+ {
+  "id": "co-grand-junction",
+  "name": "Grand Junction",
+  "state": "CO",
+  "lat": 39.0891,
+  "lon": -108.5675,
+  "epa_city": "GRAND JUNCTION"
+ },
+ {
+  "id": "ct-hartford",
+  "name": "Hartford",
+  "state": "CT",
+  "lat": 41.7659,
+  "lon": -72.6816,
+  "epa_city": "HARTFORD"
+ },
+ {
+  "id": "dc-washington",
+  "name": "Washington",
+  "state": "DC",
+  "lat": 38.9042,
+  "lon": -77.0165,
+  "epa_city": "WASHINGTON"
+ },
+ {
+  "id": "de-dover",
+  "name": "Dover",
+  "state": "DE",
+  "lat": 39.1606,
+  "lon": -75.5217,
+  "epa_city": "DOVER"
+ },
+ {
+  "id": "fl-jacksonville",
+  "name": "Jacksonville",
+  "state": "FL",
+  "lat": 30.3369,
+  "lon": -81.6616,
+  "epa_city": "JACKSONVILLE"
+ },
+ {
+  "id": "fl-miami",
+  "name": "Miami",
+  "state": "FL",
+  "lat": 25.7752,
+  "lon": -80.2086,
+  "epa_city": "MIAMI"
+ },
+ {
+  "id": "fl-orlando",
+  "name": "Orlando",
+  "state": "FL",
+  "lat": 28.4087,
+  "lon": -81.2548,
+  "epa_city": "ORLANDO"
+ },
+ {
+  "id": "fl-tallahassee",
+  "name": "Tallahassee",
+  "state": "FL",
+  "lat": 30.4535,
+  "lon": -84.2523,
+  "epa_city": "TALLAHASSEE"
+ },
+ {
+  "id": "fl-tampa",
+  "name": "Tampa",
+  "state": "FL",
+  "lat": 27.9701,
+  "lon": -82.4797,
+  "epa_city": "TAMPA"
+ },
+ {
+  "id": "ga-atlanta",
+  "name": "Atlanta",
+  "state": "GA",
+  "lat": 33.7629,
+  "lon": -84.4227,
+  "epa_city": "ATLANTA"
+ },
+ {
+  "id": "ga-augusta",
+  "name": "Augusta",
+  "state": "GA",
+  "lat": 33.4735,
+  "lon": -82.0105,
+  "epa_city": "AUGUSTA"
+ },
+ {
+  "id": "hi-honolulu",
+  "name": "Honolulu",
+  "state": "HI",
+  "lat": 21.3243,
+  "lon": -157.8476,
+  "epa_city": "HONOLULU"
+ },
+ {
+  "id": "ia-des-moines",
+  "name": "Des Moines",
+  "state": "IA",
+  "lat": 41.5726,
+  "lon": -93.6102,
+  "epa_city": "DES MOINES"
+ },
+ {
+  "id": "ia-fort-madison",
+  "name": "Fort Madison",
+  "state": "IA",
+  "lat": 40.6215,
+  "lon": -91.3463,
+  "epa_city": "FORT MADISON"
+ },
+ {
+  "id": "ia-mason-city",
+  "name": "Mason City",
+  "state": "IA",
+  "lat": 43.1478,
+  "lon": -93.2004,
+  "epa_city": "MASON CITY"
+ },
+ {
+  "id": "id-boise",
+  "name": "Boise",
+  "state": "ID",
+  "lat": 43.5993,
+  "lon": -116.2298,
+  "epa_city": "BOISE"
+ },
+ {
+  "id": "id-idaho-falls",
+  "name": "Idaho Falls",
+  "state": "ID",
+  "lat": 43.4896,
+  "lon": -112.0353,
+  "epa_city": "IDAHO FALLS"
+ },
+ {
+  "id": "il-aurora",
+  "name": "Aurora",
+  "state": "IL",
+  "lat": 41.7635,
+  "lon": -88.2901,
+  "epa_city": "AURORA"
+ },
+ {
+  "id": "il-champaign",
+  "name": "Champaign",
+  "state": "IL",
+  "lat": 40.1141,
+  "lon": -88.2746,
+  "epa_city": "CHAMPAIGN"
+ },
+ {
+  "id": "il-chicago",
+  "name": "Chicago",
+  "state": "IL",
+  "lat": 41.837,
+  "lon": -87.6849,
+  "epa_city": "CHICAGO"
+ },
+ {
+  "id": "in-fort-wayne",
+  "name": "Fort Wayne",
+  "state": "IN",
+  "lat": 41.0882,
+  "lon": -85.1428,
+  "epa_city": "FORT WAYNE"
+ },
+ {
+  "id": "in-indianapolis",
+  "name": "Indianapolis",
+  "state": "IN",
+  "lat": 39.7684,
+  "lon": -86.1581,
+  "epa_city": "INDIANAPOLIS"
+ },
+ {
+  "id": "ks-dodge-city",
+  "name": "Dodge City",
+  "state": "KS",
+  "lat": 37.7607,
+  "lon": -100.0179,
+  "epa_city": "DODGE CITY"
+ },
+ {
+  "id": "ks-kansas-city",
+  "name": "Kansas City",
+  "state": "KS",
+  "lat": 39.1225,
+  "lon": -94.7418,
+  "epa_city": "KANSAS CITY"
+ },
+ {
+  "id": "ks-wichita",
+  "name": "Wichita",
+  "state": "KS",
+  "lat": 37.6906,
+  "lon": -97.3458,
+  "epa_city": "WICHITA"
+ },
+ {
+  "id": "ky-lexington",
+  "name": "Lexington",
+  "state": "KY",
+  "lat": 38.0406,
+  "lon": -84.5037,
+  "epa_city": "LEXINGTON"
+ },
+ {
+  "id": "ky-louisville",
+  "name": "Louisville",
+  "state": "KY",
+  "lat": 38.2247,
+  "lon": -85.7406,
+  "epa_city": "LOUISVILLE"
+ },
+ {
+  "id": "ky-paducah",
+  "name": "Paducah",
+  "state": "KY",
+  "lat": 37.0709,
+  "lon": -88.6445,
+  "epa_city": "PADUCAH"
+ },
+ {
+  "id": "la-baton-rouge",
+  "name": "Baton Rouge",
+  "state": "LA",
+  "lat": 30.4404,
+  "lon": -91.1332,
+  "epa_city": "BATON ROUGE"
+ },
+ {
+  "id": "la-shreveport",
+  "name": "Shreveport",
+  "state": "LA",
+  "lat": 32.4669,
+  "lon": -93.7922,
+  "epa_city": "SHREVEPORT"
+ },
+ {
+  "id": "ma-boston",
+  "name": "Boston",
+  "state": "MA",
+  "lat": 42.3386,
+  "lon": -71.0183,
+  "epa_city": "BOSTON"
+ },
+ {
+  "id": "ma-worcester",
+  "name": "Worcester",
+  "state": "MA",
+  "lat": 42.2695,
+  "lon": -71.8078,
+  "epa_city": "WORCESTER"
+ },
+ {
+  "id": "md-baltimore",
+  "name": "Baltimore",
+  "state": "MD",
+  "lat": 39.3,
+  "lon": -76.6105,
+  "epa_city": "BALTIMORE"
+ },
+ {
+  "id": "me-orono",
+  "name": "Orono",
+  "state": "ME",
+  "lat": 44.8783,
+  "lon": -68.6881,
+  "epa_city": "ORONO"
+ },
+ {
+  "id": "me-portland",
+  "name": "Portland",
+  "state": "ME",
+  "lat": 43.6332,
+  "lon": -70.1853,
+  "epa_city": "PORTLAND"
+ },
+ {
+  "id": "mi-bay-city",
+  "name": "Bay City",
+  "state": "MI",
+  "lat": 43.5901,
+  "lon": -83.8884,
+  "epa_city": "BAY CITY"
+ },
+ {
+  "id": "mi-detroit",
+  "name": "Detroit",
+  "state": "MI",
+  "lat": 42.383,
+  "lon": -83.1022,
+  "epa_city": "DETROIT"
+ },
+ {
+  "id": "mi-grand-rapids",
+  "name": "Grand Rapids",
+  "state": "MI",
+  "lat": 42.9612,
+  "lon": -85.6556,
+  "epa_city": "GRAND RAPIDS"
+ },
+ {
+  "id": "mn-duluth",
+  "name": "Duluth",
+  "state": "MN",
+  "lat": 46.7745,
+  "lon": -92.1341,
+  "epa_city": "DULUTH"
+ },
+ {
+  "id": "mn-st-paul",
+  "name": "St. Paul",
+  "state": "MN",
+  "lat": 44.9489,
+  "lon": -93.1041,
+  "epa_city": "ST. PAUL"
+ },
+ {
+  "id": "mo-jefferson-city",
+  "name": "Jefferson City",
+  "state": "MO",
+  "lat": 38.5675,
+  "lon": -92.1753,
+  "epa_city": "JEFFERSON CITY"
+ },
+ {
+  "id": "mo-springfield",
+  "name": "Springfield",
+  "state": "MO",
+  "lat": 37.1942,
+  "lon": -93.2926,
+  "epa_city": "SPRINGFIELD"
+ },
+ {
+  "id": "mo-st-louis",
+  "name": "St. Louis",
+  "state": "MO",
+  "lat": 38.6357,
+  "lon": -90.2446,
+  "epa_city": "ST. LOUIS"
+ },
+ {
+  "id": "ms-jackson",
+  "name": "Jackson",
+  "state": "MS",
+  "lat": 32.3158,
+  "lon": -90.2129,
+  "epa_city": "JACKSON"
+ },
+ {
+  "id": "mt-billings",
+  "name": "Billings",
+  "state": "MT",
+  "lat": 45.7885,
+  "lon": -108.5525,
+  "epa_city": "BILLINGS"
+ },
+ {
+  "id": "mt-kalispell",
+  "name": "Kalispell",
+  "state": "MT",
+  "lat": 48.2162,
+  "lon": -114.3276,
+  "epa_city": "KALISPELL"
+ },
+ {
+  "id": "nc-charlotte",
+  "name": "Charlotte",
+  "state": "NC",
+  "lat": 35.209,
+  "lon": -80.831,
+  "epa_city": "CHARLOTTE"
+ },
+ {
+  "id": "nc-greensboro",
+  "name": "Greensboro",
+  "state": "NC",
+  "lat": 36.0949,
+  "lon": -79.8236,
+  "epa_city": "GREENSBORO"
+ },
+ {
+  "id": "nc-raleigh",
+  "name": "Raleigh",
+  "state": "NC",
+  "lat": 35.8319,
+  "lon": -78.641,
+  "epa_city": "RALEIGH"
+ },
+ {
+  "id": "nc-wilmington",
+  "name": "Wilmington",
+  "state": "NC",
+  "lat": 34.2092,
+  "lon": -77.8858,
+  "epa_city": "WILMINGTON"
+ },
+ {
+  "id": "nd-bismarck",
+  "name": "Bismarck",
+  "state": "ND",
+  "lat": 46.8146,
+  "lon": -100.7701,
+  "epa_city": "BISMARCK"
+ },
+ {
+  "id": "ne-kearney",
+  "name": "Kearney",
+  "state": "NE",
+  "lat": 40.7017,
+  "lon": -99.0823,
+  "epa_city": "KEARNEY"
+ },
+ {
+  "id": "ne-lincoln",
+  "name": "Lincoln",
+  "state": "NE",
+  "lat": 40.8103,
+  "lon": -96.6749,
+  "epa_city": "LINCOLN"
+ },
+ {
+  "id": "ne-omaha",
+  "name": "Omaha",
+  "state": "NE",
+  "lat": 41.2627,
+  "lon": -96.0535,
+  "epa_city": "OMAHA"
+ },
+ {
+  "id": "nh-concord",
+  "name": "Concord",
+  "state": "NH",
+  "lat": 43.2325,
+  "lon": -71.5613,
+  "epa_city": "CONCORD"
+ },
+ {
+  "id": "nh-portsmouth",
+  "name": "Portsmouth",
+  "state": "NH",
+  "lat": 43.0606,
+  "lon": -70.7803,
+  "epa_city": "PORTSMOUTH"
+ },
+ {
+  "id": "nj-edison",
+  "name": "Edison",
+  "state": "NJ",
+  "lat": 40.5187,
+  "lon": -74.4121,
+  "epa_city": "EDISON"
+ },
+ {
+  "id": "nm-albuquerque",
+  "name": "Albuquerque",
+  "state": "NM",
+  "lat": 35.1048,
+  "lon": -106.6468,
+  "epa_city": "ALBUQUERQUE"
+ },
+ {
+  "id": "nm-carlsbad",
+  "name": "Carlsbad",
+  "state": "NM",
+  "lat": 32.4008,
+  "lon": -104.241,
+  "epa_city": "CARLSBAD"
+ },
+ {
+  "id": "nm-navajo-lake",
+  "name": "Navajo Lake",
+  "state": "NM",
+  "lat": 36.8086,
+  "lon": -107.6131,
+  "epa_city": "NAVAJO LAKE"
+ },
+ {
+  "id": "nv-las-vegas",
+  "name": "Las Vegas",
+  "state": "NV",
+  "lat": 36.2335,
+  "lon": -115.264,
+  "epa_city": "LAS VEGAS"
+ },
+ {
+  "id": "nv-reno",
+  "name": "Reno",
+  "state": "NV",
+  "lat": 39.5491,
+  "lon": -119.8499,
+  "epa_city": "RENO"
+ },
+ {
+  "id": "ny-albany",
+  "name": "Albany",
+  "state": "NY",
+  "lat": 42.6657,
+  "lon": -73.7984,
+  "epa_city": "ALBANY"
+ },
+ {
+  "id": "ny-buffalo",
+  "name": "Buffalo",
+  "state": "NY",
+  "lat": 42.8925,
+  "lon": -78.8597,
+  "epa_city": "BUFFALO"
+ },
+ {
+  "id": "ny-nyc-eml",
+  "name": "New York City (EML)",
+  "state": "NY",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "epa_city": "NYC (EML)"
+ },
+ {
+  "id": "ny-rochester",
+  "name": "Rochester",
+  "state": "NY",
+  "lat": 43.1699,
+  "lon": -77.6169,
+  "epa_city": "ROCHESTER"
+ },
+ {
+  "id": "ny-syracuse",
+  "name": "Syracuse",
+  "state": "NY",
+  "lat": 43.041,
+  "lon": -76.1436,
+  "epa_city": "SYRACUSE"
+ },
+ {
+  "id": "ny-yaphank",
+  "name": "Yaphank",
+  "state": "NY",
+  "lat": 40.831,
+  "lon": -72.9317,
+  "epa_city": "YAPHANK"
+ },
+ {
+  "id": "oh-cincinnati",
+  "name": "Cincinnati",
+  "state": "OH",
+  "lat": 39.1402,
+  "lon": -84.5058,
+  "epa_city": "CINCINNATI"
+ },
+ {
+  "id": "oh-cleveland",
+  "name": "Cleveland",
+  "state": "OH",
+  "lat": 41.4785,
+  "lon": -81.6794,
+  "epa_city": "CLEVELAND"
+ },
+ {
+  "id": "oh-columbus",
+  "name": "Columbus",
+  "state": "OH",
+  "lat": 39.9839,
+  "lon": -82.9849,
+  "epa_city": "COLUMBUS"
+ },
+ {
+  "id": "oh-toledo",
+  "name": "Toledo",
+  "state": "OH",
+  "lat": 41.6641,
+  "lon": -83.5819,
+  "epa_city": "TOLEDO"
+ },
+ {
+  "id": "ok-oklahoma-city",
+  "name": "Oklahoma City",
+  "state": "OK",
+  "lat": 35.4671,
+  "lon": -97.5137,
+  "epa_city": "OKLAHOMA CITY"
+ },
+ {
+  "id": "ok-tulsa",
+  "name": "Tulsa",
+  "state": "OK",
+  "lat": 36.1279,
+  "lon": -95.9023,
+  "epa_city": "TULSA"
+ },
+ {
+  "id": "or-corvallis",
+  "name": "Corvallis",
+  "state": "OR",
+  "lat": 44.5699,
+  "lon": -123.2783,
+  "epa_city": "CORVALLIS"
+ },
+ {
+  "id": "or-portland",
+  "name": "Portland",
+  "state": "OR",
+  "lat": 45.537,
+  "lon": -122.65,
+  "epa_city": "PORTLAND"
+ },
+ {
+  "id": "pa-bloomsburg",
+  "name": "Bloomsburg",
+  "state": "PA",
+  "lat": 41.0027,
+  "lon": -76.4566,
+  "epa_city": "BLOOMSBURG"
+ },
+ {
+  "id": "pa-philadelphia",
+  "name": "Philadelphia",
+  "state": "PA",
+  "lat": 40.0094,
+  "lon": -75.1333,
+  "epa_city": "PHILADELPHIA"
+ },
+ {
+  "id": "pa-pittsburgh",
+  "name": "Pittsburgh",
+  "state": "PA",
+  "lat": 40.4399,
+  "lon": -79.9757,
+  "epa_city": "PITTSBURGH"
+ },
+ {
+  "id": "pr-san-juan",
+  "name": "San Juan",
+  "state": "PR",
+  "lat": 18.4046,
+  "lon": -66.0637,
+  "epa_city": "SAN JUAN"
+ },
+ {
+  "id": "ri-providence",
+  "name": "Providence",
+  "state": "RI",
+  "lat": 41.8231,
+  "lon": -71.4188,
+  "epa_city": "PROVIDENCE"
+ },
+ {
+  "id": "sc-columbia",
+  "name": "Columbia",
+  "state": "SC",
+  "lat": 34.0405,
+  "lon": -80.9061,
+  "epa_city": "COLUMBIA"
+ },
+ {
+  "id": "sd-pierre",
+  "name": "Pierre",
+  "state": "SD",
+  "lat": 44.3752,
+  "lon": -100.32,
+  "epa_city": "PIERRE"
+ },
+ {
+  "id": "sd-rapid-city",
+  "name": "Rapid City",
+  "state": "SD",
+  "lat": 44.0711,
+  "lon": -103.2179,
+  "epa_city": "RAPID CITY"
+ },
+ {
+  "id": "tn-knoxville",
+  "name": "Knoxville",
+  "state": "TN",
+  "lat": 35.9707,
+  "lon": -83.9493,
+  "epa_city": "KNOXVILLE"
+ },
+ {
+  "id": "tn-memphis",
+  "name": "Memphis",
+  "state": "TN",
+  "lat": 35.1092,
+  "lon": -89.9685,
+  "epa_city": "MEMPHIS"
+ },
+ {
+  "id": "tn-nashville",
+  "name": "Nashville",
+  "state": "TN",
+  "lat": 36.1627,
+  "lon": -86.7816,
+  "epa_city": "NASHVILLE"
+ },
+ {
+  "id": "tx-amarillo",
+  "name": "Amarillo",
+  "state": "TX",
+  "lat": 35.1981,
+  "lon": -101.8331,
+  "epa_city": "AMARILLO"
+ },
+ {
+  "id": "tx-austin",
+  "name": "Austin",
+  "state": "TX",
+  "lat": 30.2986,
+  "lon": -97.7541,
+  "epa_city": "AUSTIN"
+ },
+ {
+  "id": "tx-corpus-christi",
+  "name": "Corpus Christi",
+  "state": "TX",
+  "lat": 27.7543,
+  "lon": -97.1734,
+  "epa_city": "CORPUS CHRISTI"
+ },
+ {
+  "id": "tx-dallas",
+  "name": "Dallas",
+  "state": "TX",
+  "lat": 32.7933,
+  "lon": -96.7665,
+  "epa_city": "DALLAS"
+ },
+ {
+  "id": "tx-el-paso",
+  "name": "El Paso",
+  "state": "TX",
+  "lat": 31.8478,
+  "lon": -106.4311,
+  "epa_city": "EL PASO"
+ },
+ {
+  "id": "tx-ft-worth",
+  "name": "Fort Worth",
+  "state": "TX",
+  "lat": 32.782,
+  "lon": -97.3486,
+  "epa_city": "FT. WORTH"
+ },
+ {
+  "id": "tx-harlingen",
+  "name": "Harlingen",
+  "state": "TX",
+  "lat": 26.1912,
+  "lon": -97.6974,
+  "epa_city": "HARLINGEN"
+ },
+ {
+  "id": "tx-houston",
+  "name": "Houston",
+  "state": "TX",
+  "lat": 29.7857,
+  "lon": -95.3888,
+  "epa_city": "HOUSTON"
+ },
+ {
+  "id": "tx-laredo",
+  "name": "Laredo",
+  "state": "TX",
+  "lat": 27.5604,
+  "lon": -99.4892,
+  "epa_city": "LAREDO"
+ },
+ {
+  "id": "tx-lubbock",
+  "name": "Lubbock",
+  "state": "TX",
+  "lat": 33.5619,
+  "lon": -101.8889,
+  "epa_city": "LUBBOCK"
+ },
+ {
+  "id": "tx-san-angelo",
+  "name": "San Angelo",
+  "state": "TX",
+  "lat": 31.4411,
+  "lon": -100.4505,
+  "epa_city": "SAN ANGELO"
+ },
+ {
+  "id": "tx-san-antonio",
+  "name": "San Antonio",
+  "state": "TX",
+  "lat": 29.4628,
+  "lon": -98.5246,
+  "epa_city": "SAN ANTONIO"
+ },
+ {
+  "id": "ut-salt-lake-city",
+  "name": "Salt Lake City",
+  "state": "UT",
+  "lat": 40.7769,
+  "lon": -111.931,
+  "epa_city": "SALT LAKE CITY"
+ },
+ {
+  "id": "ut-st-george",
+  "name": "St. George",
+  "state": "UT",
+  "lat": 37.077,
+  "lon": -113.5765,
+  "epa_city": "ST. GEORGE"
+ },
+ {
+  "id": "va-harrisonburg",
+  "name": "Harrisonburg",
+  "state": "VA",
+  "lat": 38.4363,
+  "lon": -78.8733,
+  "epa_city": "HARRISONBURG"
+ },
+ {
+  "id": "va-richmond",
+  "name": "Richmond",
+  "state": "VA",
+  "lat": 37.5314,
+  "lon": -77.476,
+  "epa_city": "RICHMOND"
+ },
+ {
+  "id": "va-virginia-beach",
+  "name": "Virginia Beach",
+  "state": "VA",
+  "lat": 36.7795,
+  "lon": -76.0291,
+  "epa_city": "VIRGINIA BEACH"
+ },
+ {
+  "id": "vt-burlington",
+  "name": "Burlington",
+  "state": "VT",
+  "lat": 44.4919,
+  "lon": -73.2389,
+  "epa_city": "BURLINGTON"
+ },
+ {
+  "id": "wa-ellensburg",
+  "name": "Ellensburg",
+  "state": "WA",
+  "lat": 47.0001,
+  "lon": -120.5495,
+  "epa_city": "ELLENSBURG"
+ },
+ {
+  "id": "wa-olympia",
+  "name": "Olympia",
+  "state": "WA",
+  "lat": 47.0406,
+  "lon": -122.895,
+  "epa_city": "OLYMPIA"
+ },
+ {
+  "id": "wa-richland",
+  "name": "Richland",
+  "state": "WA",
+  "lat": 46.287,
+  "lon": -119.294,
+  "epa_city": "RICHLAND"
+ },
+ {
+  "id": "wa-seattle",
+  "name": "Seattle",
+  "state": "WA",
+  "lat": 47.6193,
+  "lon": -122.3515,
+  "epa_city": "SEATTLE"
+ },
+ {
+  "id": "wa-spokane",
+  "name": "Spokane",
+  "state": "WA",
+  "lat": 47.6669,
+  "lon": -117.4333,
+  "epa_city": "SPOKANE"
+ },
+ {
+  "id": "wi-la-crosse",
+  "name": "La Crosse",
+  "state": "WI",
+  "lat": 43.8247,
+  "lon": -91.2246,
+  "epa_city": "LA CROSSE"
+ },
+ {
+  "id": "wi-madison",
+  "name": "Madison",
+  "state": "WI",
+  "lat": 43.0878,
+  "lon": -89.4299,
+  "epa_city": "MADISON"
+ },
+ {
+  "id": "wi-milwaukee",
+  "name": "Milwaukee",
+  "state": "WI",
+  "lat": 43.0633,
+  "lon": -87.9667,
+  "epa_city": "MILWAUKEE"
+ },
+ {
+  "id": "wi-shawano",
+  "name": "Shawano",
+  "state": "WI",
+  "lat": 44.7779,
+  "lon": -88.586,
+  "epa_city": "SHAWANO"
+ },
+ {
+  "id": "wv-charleston",
+  "name": "Charleston",
+  "state": "WV",
+  "lat": 38.3487,
+  "lon": -81.6323,
+  "epa_city": "CHARLESTON"
+ },
+ {
+  "id": "wy-casper",
+  "name": "Casper",
+  "state": "WY",
+  "lat": 42.8421,
+  "lon": -106.3213,
+  "epa_city": "CASPER"
+ }
+]

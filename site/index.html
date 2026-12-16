@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RadNet mirror</title>
+<style>body{font:15px/1.5 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code{background:#eee;padding:0 .2em}</style>
+</head>
+<body>
+<h1>RadNet mirror</h1>
+<p>Hourly copy of EPA RadNet near-real-time gamma readings as JSON, served with CORS for browser use.
+Format and source: <a href="https://github.com/FunkeDope/radnet-mirror">README</a>.</p>
+<ul>
+<li><a href="stations.json"><code>stations.json</code></a>: station list with coordinates</li>
+<li><a href="latest.json"><code>latest.json</code></a>: newest reading per station, with a 30-day normal range</li>
+<li><code>stations/{id}.json</code>: last 48 hours, e.g. <a href="stations/pa-philadelphia.json">pa-philadelphia</a></li>
+<li><a href="status.json"><code>status.json</code></a>: last run's failures</li>
+</ul>
+<p>Data: U.S. EPA RadNet (public domain). Not affiliated with EPA.</p>
+</body>
+</html>
