@@ -33,6 +33,8 @@ console.log(`${phl.dose} nSv/h at ${phl.time} (normal ${phl.normal.p05}–${phl.
   so a delayed or dropped run leaves no gap once the next run succeeds.
 - EPA readings appear roughly 60 to 80 minutes after collection, so the newest reading is
   usually 1 to 2 hours old. Check `time` / `age_min`, and `generated_at` for when the mirror ran.
+- GitHub Pages sends `Cache-Control: max-age=600`, so browsers and the CDN may serve a copy up
+  to 10 minutes old after a deploy. That is small next to the hourly schedule.
 - Requests to EPA are sequential, with a 1.5 second pause between them and a descriptive
   User-Agent. A full run takes about 5 minutes.
 - If a station's download fails, its previously published file is reused and marked
@@ -40,6 +42,8 @@ console.log(`${phl.dose} nSv/h at ${phl.time} (normal ${phl.normal.p05}–${phl.
   good deployment stays online.
 - History is not committed. Each run deploys a fresh Pages artifact, so the repository does not
   grow. Only the last 48 hours are kept; EPA's own CSV files are the archive.
+- After each deploy a `verify` job fetches the live `latest.json` with an `Origin` header and
+  fails the run if the `Access-Control-Allow-Origin: *` header is missing or the data is stale.
 - GitHub disables scheduled workflows in repositories with no activity for 60 days. Each run
   re-enables its own workflow through the API, which resets that timer without a commit.
 
