@@ -48,9 +48,26 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  verify:
+    # Confirms the live site serves fresh JSON with a CORS header a browser on another origin accepts.
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check live latest.json and CORS
+        env:
+          URL: ${{ needs.deploy.outputs.page_url }}latest.json
+        run: |
+          sleep 20
+          curl -sS -D headers.txt -o latest.json -H 'Origin: https://skiddie.life' "$URL"
+          cat headers.txt
+          grep -qi '^access-control-allow-origin: \*' headers.txt || { echo "::error::No ACAO * header"; exit 1; }
+          node -e 'const j=require("./latest.json");const n=Object.keys(j.stations).length;const age=(Date.now()-Date.parse(j.generated_at))/60e3;console.log("generated_at",j.generated_at,"stations",n,"age_min",age.toFixed(1));if(n<100||age>30)process.exit(1)'
