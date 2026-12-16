@@ -91,7 +91,7 @@ function quantile(sorted, q) {
   return sorted[lo] + (sorted[hi] - sorted[lo]) * (pos - lo);
 }
 const round = (n, d = 1) => (n == null ? null : Math.round(n * 10 ** d) / 10 ** d);
-const iso = (t) => new Date(t).toISOString().replace('.000Z', 'Z');
+const iso = (t) => new Date(t).toISOString().slice(0, 19) + 'Z';
 
 function normalRange(rows, now) {
   const from = now - NORMAL_DAYS * 24 * HOUR;
